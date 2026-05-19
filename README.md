@@ -13,7 +13,6 @@ Site Blocker is a Google Chrome extension that allows you to block specific webs
 - Designed for productivity and focus
 
 ---
--
 
 ## 📦 Installation
 
